@@ -21,3 +21,11 @@
 - `coins.ASM` - Places, draws, and collects highway pickups.
 - `interpolation.ASM` - Smooths rendered positions between          simulation ticks.
 - `traffic_profiles.ASM` - Stores rear profiles for highway traffic vehicles.
+- `vehicle_profiles.ASM` - Stores the base shapes for cars, bikes, and other vehicles.
+- `chase_art_table.ASM` - Maps selectable vehicles to their chase-view artwork.
+- `chase_art_sedan.ASM` - Stores the sedan chase-view artwork.
+- `chase_art_sports.ASM` - Stores the sports car chase-view artwork.
+- `chase_art_hatch.ASM` - Stores the hatchback chase-view
+- `world_objects.ASM` - Queues and depth-sorts objects and draws vehicles and scenery.
+- `scenery_profiles.ASM` - Stores the shapes of buildings, lamps, and cones.
+- `profile_renderer.ASM` - Scales and draws object profiles with their assigned colors.
