@@ -16,3 +16,8 @@
 - `road.ASM` - Draws the road surface, lane markings, and headlight beam.
 - `birds.ASM` - Draws the animated flock in the sky.
 - `scene.ASM` - Sets up the camera and draws the world scene.
+- `traffic_layout.ASM` - Defines the highway traffic sequence, lanes, and movement speeds.
+- `traffic.ASM` - Spawns and updates highway traffic.
+- `coins.ASM` - Places, draws, and collects highway pickups.
+- `interpolation.ASM` - Smooths rendered positions between          simulation ticks.
+- `traffic_profiles.ASM` - Stores rear profiles for highway traffic vehicles.

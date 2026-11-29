@@ -16,3 +16,8 @@
 %include "src/phase_2_driving/birds.ASM"
 %include "src/phase_2_driving/road.ASM"
 %include "src/phase_2_driving/projection.ASM"
+%include "src/phase_2_driving/coins.ASM"
+%include "src/phase_2_driving/traffic.ASM"
+%include "src/phase_2_driving/interpolation.ASM"
+%include "src/phase_2_driving/traffic_profiles.ASM"
+%include "src/phase_2_driving/traffic_layout.ASM"
